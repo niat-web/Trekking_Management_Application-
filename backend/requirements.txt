@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+pydantic-settings
+passlib[argon2]
+python-jose
+aioredis
+apscheduler
+sendgrid
+python-multipart
